@@ -6,7 +6,7 @@ Repository: http://github.com/heavenshell/vim-pydocstring/
 License: BSD, see LICENSE for more details.
 
 ==============================================================================
-CONTENTS					*pydocstring-vim-contents*
+CONTENTS					*pydocstring-contents*
 
 Introduction		|pydocstring-introduction|
 Install			|pydocstring-install|
@@ -15,9 +15,9 @@ Template		|pydocstring-template|
 Variables		|pydocstring-variables|
 
 ==============================================================================
-INTRODUCTION					*pydocstring-vim-introduction*
+INTRODUCTION					*pydocstring-introduction*
 
-|Pydocstring| is a generater of Python docstring.
+Pydocstring is a generater of Python docstring.
 
  * Insert one-line docstring.
  * Insert multi-line docstring.
@@ -29,7 +29,7 @@ This plugin is heavily inspired by phpdoc.vim and sonictemplate.vim.
   https://github.com/mattn/sonictemplate-vim
 
 ==============================================================================
-INSTALL						*pydocstring-vim-install*
+INSTALL						*pydocstring-install*
 
 Install the distributed files into Vim runtime directory which is usually
 ~/.vim/, or $HOME/vimfiles on Windows.
@@ -53,7 +53,7 @@ Than set installed `doq` path to |g:pydocstring_doq_path|.
 Activated venv needs to be deactivated before insatll doq.
 
 ==============================================================================
-TUTORIAL					*pydocstring-vim-tutorial*
+TUTORIAL					*pydocstring-tutorial*
 
 1. def keyword.
   Define function to your code.
@@ -169,7 +169,7 @@ TUTORIAL					*pydocstring-vim-tutorial*
   Then docstrings will put under class, def keywords.
 
 ==============================================================================
-TEMPLATE					*pydocstring-vim-template*
+TEMPLATE					*pydocstring-template*
 
 If you don't like default docstring, You can modify docstring template.
 >
@@ -179,9 +179,9 @@ You can create custom template.
 See `tests/templates' for example.
 
 ==============================================================================
-VARIABLES					*pydocstring-vim-variables*
+VARIABLES					*pydocstring-variables*
 
-pydocstring_formatter				*g:pydocstring_formatter*
+g:pydocstring_formatter				*g:pydocstring_formatter*
 		Formatter option.
 		'sphinx', 'google', 'numpy'
 		Default value is 'sphinx'
